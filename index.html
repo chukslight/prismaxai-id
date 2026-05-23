@@ -1,0 +1,126 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Prismax ID</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+</head>
+
+<body>
+
+  <!-- FORM -->
+
+  <section class="form-page" id="form-page">
+
+    <div class="form-box">
+
+      <img src="prismax-logo.jpg" class="logo">
+
+      <h1>Prismax</h1>
+
+      <p>AI Community Identity Card</p>
+
+      <form id="member-form">
+
+        <input
+          type="text"
+          id="name"
+          placeholder="Full Name"
+          required
+        >
+
+        <input
+          type="text"
+          id="role"
+          placeholder="Role"
+          required
+        >
+
+        <input
+          type="file"
+          id="imageUpload"
+          accept="image/*"
+          required
+        >
+
+        <button type="submit">
+          Generate Card
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- RESULT -->
+
+  <section class="result-page hidden" id="result-page">
+
+    <div class="member-card" id="card">
+
+      <div class="overlay"></div>
+
+      <!-- TOP -->
+
+      <div class="card-top">
+
+        <img
+          src="prismax-logo.jpg"
+          class="card-logo"
+        >
+
+        <span class="status">
+          VERIFIED
+        </span>
+
+      </div>
+
+
+      <!-- IMAGE -->
+
+      <div class="image-wrap">
+
+        <img
+          id="profile-img"
+          class="profile-img"
+        >
+
+      </div>
+
+
+      <!-- CONTENT -->
+
+      <div class="card-content">
+
+        <h2 id="display-name"></h2>
+
+        <p class="role" id="display-role"></p>
+
+      </div>
+
+    </div>
+
+
+    <button id="download-btn">
+      Download ID
+    </button>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
